@@ -1,5 +1,19 @@
 # Tata Power — EV Charging Infrastructure Analytics
 
+<!-- project-brief:start -->
+
+> **Problem I faced** — Charging sessions, stations, customers, and costs were spread across separate files.
+
+**How I figured it out** — I joined and cleaned the records so demand and financial metrics could be read together.
+
+**What I built** — An Excel dashboard for utilization, customer behavior, and expansion opportunities.
+
+**Workflow** — Load source files → clean and enrich sessions → calculate metrics → explore the dashboard.
+
+**Tech used** — Microsoft Excel, CSV
+
+<!-- project-brief:end -->
+
 **Project:** Bengaluru EV Charging Network | Excel Dashboard | WsCube Tech Assignment
 
 ## Project structure
